@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="আব্দুর রউফ মোল্লা রাসেল — ওয়েব ডেভেলপার, সাইবার নিরাপত্তা বিশেষজ্ঞ, OSINT ও AI · Drobon Aegis প্রতিষ্ঠাতা · প্রজেক্ট গ্রহণ চলছে">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#EEF4FF"/>
+      <stop offset="100%" stop-color="#F5F0FF"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="12%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="92%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#CBD5E1" stroke-width="1" opacity="0.5"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="260" rx="18"/></clipPath>
+  </defs>
+  <style>
+    @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: 0.25 } }
+    @keyframes shimmer { 0% { transform: translateX(-320px) } 100% { transform: translateX(1240px) } }
+    @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
+    .pulse { animation: pulse 1.8s ease-in-out infinite; }
+    .shimmer { animation: shimmer 7s linear infinite; }
+    .float { animation: float 4.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect width="1200" height="260" fill="url(#grid)"/>
+    <rect width="1200" height="260" fill="url(#glow1)"/>
+    <rect width="1200" height="260" fill="url(#glow2)"/>
+    <rect y="0" width="1200" height="4" fill="url(#accent)"/>
+    <rect class="shimmer" y="0" width="280" height="4" fill="#FFFFFF" opacity="0.8"/>
+
+    <g transform="translate(66, 56)" class="float">
+      <circle cx="60" cy="60" r="62" fill="none" stroke="#0891B2" stroke-opacity="0.25" stroke-width="1.5"/>
+      <circle cx="60" cy="60" r="53" fill="#FFFFFF" stroke="url(#accent)" stroke-width="2"/>
+      <path d="M60 22 L92 34 V62 C92 84 78 98 60 104 C42 98 28 84 28 62 V34 Z" fill="#EFF6FF" stroke="#0891B2" stroke-width="2"/>
+      <text x="60" y="76" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="url(#accent)">D</text>
+    </g>
+
+    <text x="210" y="122" font-family="'Noto Sans Bengali', 'Nirmala UI', 'Bengali UI', 'Vrinda', 'SolaimanLipi', sans-serif" font-size="42" font-weight="800" fill="url(#title)">আব্দুর রউফ মোল্লা রাসেল</text>
+    <text x="212" y="158" font-family="'Noto Sans Bengali', 'Nirmala UI', 'Bengali UI', 'Vrinda', 'SolaimanLipi', sans-serif" font-size="18" font-weight="600" fill="#0369A1">ওয়েব ডেভেলপমেন্ট  ·  সাইবার নিরাপত্তা  ·  OSINT  ·  AI</text>
+    <text x="212" y="188" font-family="'Noto Sans Bengali', 'Nirmala UI', 'Bengali UI', 'Vrinda', 'SolaimanLipi', sans-serif" font-size="16" fill="#475569">প্রতিষ্ঠাতা ও Director of Operations — Drobon Aegis  |  বাংলাদেশ</text>
+
+    <g transform="translate(210, 208)">
+      <rect width="286" height="36" rx="18" fill="#D1FAE5" stroke="#059669" stroke-opacity="0.6"/>
+      <circle class="pulse" cx="22" cy="18" r="6" fill="#059669"/>
+      <text x="40" y="23" font-family="'Noto Sans Bengali', 'Nirmala UI', 'Bengali UI', 'Vrinda', sans-serif" font-size="13" font-weight="700" fill="#065F46">লাইভ · প্রজেক্ট গ্রহণ চলছে</text>
+    </g>
+    <g transform="translate(508, 208)">
+      <rect width="150" height="36" rx="18" fill="#EDE9FE" stroke="#7C3AED" stroke-opacity="0.5"/>
+      <text x="18" y="23" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#5B21B6" letter-spacing="1">@DROBON</text>
+    </g>
+    <g transform="translate(670, 208)">
+      <rect width="176" height="36" rx="18" fill="#FFEDD5" stroke="#EA580C" stroke-opacity="0.5"/>
+      <text x="18" y="23" font-family="'Noto Sans Bengali', 'Nirmala UI', 'Bengali UI', 'Vrinda', sans-serif" font-size="13" font-weight="700" fill="#9A3412">🇧🇩 বাংলাদেশ</text>
+    </g>
+    <rect y="256" width="1200" height="4" fill="url(#accent)" opacity="0.7"/>
+  </g>
+</svg>
