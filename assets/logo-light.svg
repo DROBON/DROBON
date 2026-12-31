@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 100" width="480" height="100" role="img" aria-label="Drobon Aegis — Abdur Rouf Molla Rasel logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes glow { 0%,100% { opacity: 0.55 } 50% { opacity: 1 } }
+    .glow { animation: glow 3s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g transform="translate(8, 10)">
+    <circle cx="40" cy="40" r="38" fill="none" stroke="url(#g)" stroke-width="1.5" opacity="0.35" class="glow"/>
+    <path d="M40 4 L72 16 V44 C72 65 58 79 40 85 C22 79 8 65 8 44 V16 Z" fill="#FFFFFF" stroke="url(#g)" stroke-width="2.5"/>
+    <path d="M40 12 L65 22 V44 C65 60 54 72 40 77 C26 72 15 60 15 44 V22 Z" fill="none" stroke="#0891B2" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="40" y="56" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#g)">D</text>
+  </g>
+  <text x="104" y="50" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="4" fill="url(#t)">DROBON</text>
+  <text x="106" y="72" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="4" fill="#0369A1">AEGIS  ·  BUILD  ·  PROTECT</text>
+  <rect x="104" y="82" width="300" height="2" rx="1" fill="url(#g)" opacity="0.8"/>
+</svg>

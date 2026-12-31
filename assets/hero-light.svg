@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Abdur Rouf Molla Rasel — Cybersecurity, OSINT, DevOps and AI. Founder and Director of Operations at Drobon Aegis. Live status: building.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Abdur Rouf Molla Rasel — Web development, cybersecurity, OSINT and AI. Founder of Drobon Aegis. Live, accepting projects.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F8FAFC"/>
       <stop offset="55%" stop-color="#EEF4FF"/>
       <stop offset="100%" stop-color="#F5F0FF"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="15%" cy="20%" r="48%">
-      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/>
+    <radialGradient id="glow1" cx="12%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.20"/>
       <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="88%" cy="82%" r="48%">
-      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.18"/>
+    <radialGradient id="glow2" cx="92%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
@@ -26,65 +26,49 @@
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#CBD5E1" stroke-width="1" opacity="0.5"/>
     </pattern>
-    <clipPath id="frame"><rect width="1200" height="360" rx="18"/></clipPath>
+    <clipPath id="frame"><rect width="1200" height="260" rx="18"/></clipPath>
   </defs>
   <style>
     @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: 0.25 } }
     @keyframes shimmer { 0% { transform: translateX(-320px) } 100% { transform: translateX(1240px) } }
-    @keyframes blink { 0%,49% { opacity: 1 } 50%,100% { opacity: 0 } }
     @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
     .pulse { animation: pulse 1.8s ease-in-out infinite; }
     .shimmer { animation: shimmer 7s linear infinite; }
-    .blink { animation: blink 1s step-end infinite; }
     .float { animation: float 4.5s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="360" fill="url(#bg)"/>
-    <rect width="1200" height="360" fill="url(#grid)"/>
-    <rect width="1200" height="360" fill="url(#glow1)"/>
-    <rect width="1200" height="360" fill="url(#glow2)"/>
-    <rect width="1200" height="4" fill="url(#accent)"/>
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect width="1200" height="260" fill="url(#grid)"/>
+    <rect width="1200" height="260" fill="url(#glow1)"/>
+    <rect width="1200" height="260" fill="url(#glow2)"/>
+    <rect y="0" width="1200" height="4" fill="url(#accent)"/>
     <rect class="shimmer" y="0" width="280" height="4" fill="#FFFFFF" opacity="0.8"/>
 
-    <g transform="translate(76, 92)" class="float">
+    <g transform="translate(66, 56)" class="float">
       <circle cx="60" cy="60" r="62" fill="none" stroke="#0891B2" stroke-opacity="0.25" stroke-width="1.5"/>
       <circle cx="60" cy="60" r="53" fill="#FFFFFF" stroke="url(#accent)" stroke-width="2"/>
       <path d="M60 22 L92 34 V62 C92 84 78 98 60 104 C42 98 28 84 28 62 V34 Z" fill="#EFF6FF" stroke="#0891B2" stroke-width="2"/>
       <text x="60" y="76" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="url(#accent)">D</text>
     </g>
 
-    <text x="230" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="39" font-weight="800" letter-spacing="1" fill="url(#title)">ABDUR ROUF MOLLA RASEL</text>
-    <text x="232" y="176" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="18" fill="#0369A1" letter-spacing="2">WEB DEVELOPMENT  ·  CYBERSECURITY  ·  AI</text>
-    <text x="232" y="209" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#475569">Fast · Secure · Mobile-ready websites  |  Founder, Drobon Aegis</text>
+    <text x="210" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="1" fill="url(#title)">ABDUR ROUF MOLLA RASEL</text>
+    <text x="212" y="158" font-family="Consolas, SFMono-Regular, Menlo, monospace" font-size="18" fill="#0369A1" letter-spacing="2">WEB DEVELOPMENT  ·  CYBERSECURITY  ·  OSINT  ·  AI</text>
+    <text x="212" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#475569">Founder &amp; Director of Operations — Drobon Aegis  |  Bangladesh</text>
 
-    <g transform="translate(232, 238)">
+    <g transform="translate(210, 208)">
       <rect width="286" height="36" rx="18" fill="#D1FAE5" stroke="#059669" stroke-opacity="0.6"/>
       <circle class="pulse" cx="22" cy="18" r="6" fill="#059669"/>
       <text x="40" y="23" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#065F46" letter-spacing="1">LIVE · ACCEPTING PROJECTS</text>
     </g>
-    <g transform="translate(530, 238)">
+    <g transform="translate(508, 208)">
       <rect width="150" height="36" rx="18" fill="#EDE9FE" stroke="#7C3AED" stroke-opacity="0.5"/>
       <text x="18" y="23" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#5B21B6" letter-spacing="1">@DROBON</text>
     </g>
-    <g transform="translate(692, 238)">
+    <g transform="translate(670, 208)">
       <rect width="176" height="36" rx="18" fill="#FFEDD5" stroke="#EA580C" stroke-opacity="0.5"/>
       <text x="18" y="23" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#9A3412" letter-spacing="1">BANGLADESH</text>
     </g>
-
-    <g transform="translate(890, 86)" class="float">
-      <rect width="280" height="188" rx="12" fill="#0B1224" fill-opacity="0.96" stroke="#0891B2" stroke-opacity="0.5"/>
-      <path d="M12 30 H268" stroke="#00E5FF" stroke-opacity="0.2"/>
-      <circle cx="20" cy="15" r="5" fill="#FF5F56"/>
-      <circle cx="38" cy="15" r="5" fill="#FFBD2E"/>
-      <circle cx="56" cy="15" r="5" fill="#27C93F"/>
-      <text x="150" y="19" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="11" fill="#8B949E">drobon@aegis:~$</text>
-      <text x="18" y="62" font-family="Consolas, Menlo, monospace" font-size="13" fill="#00FF9C">$ ./start-project</text>
-      <text x="18" y="88" font-family="Consolas, Menlo, monospace" font-size="12" fill="#E6EDF3">1. Tell me your idea</text>
-      <text x="18" y="114" font-family="Consolas, Menlo, monospace" font-size="12" fill="#8B949E">2. Get a free quote</text>
-      <text x="18" y="136" font-family="Consolas, Menlo, monospace" font-size="12" fill="#8B949E">3. Launch your site</text>
-      <text x="18" y="166" font-family="Consolas, Menlo, monospace" font-size="13" fill="#00E5FF">$ <tspan class="blink">█</tspan></text>
-    </g>
-    <rect y="356" width="1200" height="4" fill="url(#accent)" opacity="0.7"/>
+    <rect y="256" width="1200" height="4" fill="url(#accent)" opacity="0.7"/>
   </g>
 </svg>
