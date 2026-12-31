@@ -1,0 +1,69 @@
+name: 🌐 ওয়েবসাইট প্রজেক্টের কোট নিন
+description: আপনার ওয়েবসাইট/ওয়েব অ্যাপের কথা লিখুন — আমি স্কোপ ও কোট পাঠাব।
+title: "[Project Inquiry] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### স্বাগতম! 👋
+        নিচের তথ্যগুলো পূরণ করলে আমি আপনার প্রয়োজন বুঝে **স্কোপ, সময় ও কোট** নিয়ে কথা বলতে পারব।
+
+        > ⚠️ এটি একটি **public issue** — সবাই দেখতে পারবে। তাই পাসওয়ার্ড, API key বা গোপন তথ্য এখানে লিখবেন না।
+
+  - type: input
+    id: name
+    attributes:
+      label: আপনার নাম / প্রতিষ্ঠানের নাম
+      placeholder: উদাহরণ: রাসেল ট্রেডার্স বা মো. রহিম
+    validations:
+      required: true
+
+  - type: dropdown
+    id: project_type
+    attributes:
+      label: কী তৈরি করতে চান?
+      options:
+        - ল্যান্ডিং পেজ / পোর্টফোলিও সাইট
+        - কোম্পানি বা ব্যবসায়িক ওয়েবসাইট
+        - ওয়েব অ্যাপ / SaaS / ড্যাশবোর্ড
+        - ই-কমার্স / অনলাইন শপ
+        - অ্যান্ড্রয়েড অ্যাপ
+        - Existing সাইট রিডিজাইন / সিকিউরিটি ও স্পিড ফিক্স
+        - অন্য কিছু (নিচে লিখুন)
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: প্রজেক্টের বিস্তারিত
+      description: কী কী ফিচার/পেজ দরকার, রেফারেন্স সাইট থাকলে লিংক দিন।
+      placeholder: |
+        উদাহরণ: ৫ পেজের কোম্পানি সাইট + হোমপেজে সার্ভিস, গ্যালারি, যোগাযোগ ফর্ম, বাংলা/ইংরেজি সুইচ...
+    validations:
+      required: true
+
+  - type: input
+    id: timeline
+    attributes:
+      label: কত দিনের মধ্যে চাই? (ঐচ্ছিক)
+      placeholder: উদাহরণ: ২ সপ্তাহ / এই মাসের মধ্যে / জরুরি
+    validations:
+      required: false
+
+  - type: input
+    id: budget
+    attributes:
+      label: আনুমানিক বাজেট (ঐচ্ছিক)
+      placeholder: উদাহরণ: ১০,০০০ – ২৫,০০০ টাকা / আলোচনা করব
+    validations:
+      required: false
+
+  - type: input
+    id: contact
+    attributes:
+      label: যোগাযোগের মাধ্যম (ঐচ্ছিক)
+      description: ইমেইল বা ফেসবুক লিংক দিন। গোপন তথ্য এখানে দেবেন না।
+      placeholder: উদাহরণ:Facebook প্রোফাইল লিংক
+    validations:
+      required: false
